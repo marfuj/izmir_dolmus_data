@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T11:38:01.300560+00:00",
+ "updated": "2026-11-29T11:48:43.858968+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
- "count": 86,
+ "count": 85,
  "events": [
   {
    "id": "ibb_6583",
@@ -32,24 +32,6 @@
    "image": "https://kultursanat.izmir.bel.tr/YuklenenDosyalar/Etkinlikler/Kucuk/20260410_114302_etkinlik.jpg",
    "url": "izmir-mutfak-muzesiE28099nin-tanitim-sergisigol-gazinosuE28099nda-ziyarete-acildi",
    "desc": "İzmir Mutfak Müzesi'nin Tanıtım Sergisi Göl Gazinosu'nda Ziyarete Açıldı..."
-  },
-  {
-   "id": "tm_Z2HyzZyMZkjo15vve",
-   "source": "ticketmaster",
-   "title": "Göksel",
-   "category": "Music",
-   "start": "2026-11-28T18:00:00Z",
-   "venue": "The Factory PSM - Tarihi Havagazı Fabrikası",
-   "city": "İzmir",
-   "lat": 38.440344,
-   "lng": 27.151711,
-   "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
-   "url": "https://www.biletix.com/performance/5RG9A/001/TURKIYE/tr",
-   "desc": null,
-   "genre": "Pop",
-   "price_min": null,
-   "price_max": null,
-   "currency": null
   },
   {
    "id": "tm_Z6HyzZyMZ1kvpbFZv",
@@ -349,10 +331,10 @@
    "city": "İzmir",
    "lat": 38.454575,
    "lng": 27.099511,
-   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
    "url": "https://www.biletix.com/performance/52770/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Theatre",
+   "genre": "Comedy",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -529,10 +511,10 @@
    "city": "İzmir",
    "lat": 38.454575,
    "lng": 27.099511,
-   "image": "https://s1.ticketm.net/dam/c/779/d4bc7e11-1b50-4aa4-a2be-0a21569f5779_106531_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/a/88b/25b6ce65-0e37-4b89-b07e-a6957719988b_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/56595/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Folk",
+   "genre": "World",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -1352,7 +1334,7 @@
    "source": "ticketmaster",
    "title": "Cem Adrian",
    "category": "Music",
-   "start": "2027-03-12T18:00:00Z",
+   "start": "2027-02-27T18:00:00Z",
    "venue": "The Factory PSM - Tarihi Havagazı Fabrikası",
    "city": "İzmir",
    "lat": 38.440344,
