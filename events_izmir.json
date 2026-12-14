@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T17:29:09.839260+00:00",
+ "updated": "2026-12-14T18:58:57.970781+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
- "count": 91,
+ "count": 92,
  "events": [
   {
    "id": "ibb_6835",
@@ -505,6 +505,24 @@
    "currency": null
   },
   {
+   "id": "tm_ZaHyzZyMZ6_G7HZZv",
+   "source": "ticketmaster",
+   "title": "Lessio & Aslar Warm Up: Astral",
+   "category": "Music",
+   "start": "2027-01-09T18:30:00Z",
+   "venue": "Cliff Venue",
+   "city": "İzmir",
+   "lat": 38.463610996536,
+   "lng": 27.218173814649738,
+   "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_PORTRAIT_16_9.jpg",
+   "url": "https://www.biletix.com/performance/6OF00/001/TURKIYE/tr",
+   "desc": null,
+   "genre": "Hip-Hop/Rap",
+   "price_min": null,
+   "price_max": null,
+   "currency": null
+  },
+  {
    "id": "tm_Z1HyzZyMZ6Crk7vve",
    "source": "ticketmaster",
    "title": "Ali Poyrazoğlu Şıngır Şıngır Beyoğlu",
@@ -874,10 +892,10 @@
    "city": "İzmir",
    "lat": 38.41541665414682,
    "lng": 27.12614875247563,
-   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/6D716/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Comedy",
+   "genre": "Theatre",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -1324,10 +1342,10 @@
    "city": "İzmir",
    "lat": 38.39914894462486,
    "lng": 27.068317879464047,
-   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/66505/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Comedy",
+   "genre": "Theatre",
    "price_min": null,
    "price_max": null,
    "currency": null
