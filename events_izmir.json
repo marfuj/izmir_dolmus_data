@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T09:39:57.346524+00:00",
+ "updated": "2026-12-18T09:27:27.129971+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
- "count": 89,
+ "count": 90,
  "events": [
   {
    "id": "ibb_6835",
@@ -17,24 +17,6 @@
    "image": "https://kultursanat.izmir.bel.tr/YuklenenDosyalar/Etkinlikler/Kucuk/20260410_114302_etkinlik.jpg",
    "url": "izmir-mutfak-muzesiE28099nin-tanitim-sergisigol-gazinosuE28099nda-ziyarete-acildi",
    "desc": "İzmir Mutfak Müzesi'nin Tanıtım Sergisi Göl Gazinosu'nda Ziyarete Açıldı..."
-  },
-  {
-   "id": "tm_Z2HyzZyMZk8Q5xvve",
-   "source": "ticketmaster",
-   "title": "Oradan Bakınca Mutluyuz",
-   "category": "Arts & Theatre",
-   "start": "2026-12-17T17:30:00Z",
-   "venue": "Bostanlı Karşıyaka Theatre",
-   "city": "İzmir",
-   "lat": 38.454575,
-   "lng": 27.099511,
-   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
-   "url": "https://www.biletix.com/performance/5FPAX/001/TURKIYE/tr",
-   "desc": null,
-   "genre": "Theatre",
-   "price_min": null,
-   "price_max": null,
-   "currency": null
   },
   {
    "id": "tm_Z2HyzZyMZkbQu7vve",
@@ -309,7 +291,7 @@
   {
    "id": "tm_Z2HyzZyMZkpQ5kvve",
    "source": "ticketmaster",
-   "title": "Serdar Ortaç Yemekli Gala",
+   "title": "Serdar Ortaç Yılbaşı Özel Yemekli Gala",
    "category": "Music",
    "start": "2026-12-31T18:00:00Z",
    "venue": "Balçova Termal Otel",
@@ -399,7 +381,7 @@
   {
    "id": "tm_ZaHyzZyMZ6_G7HZZv",
    "source": "ticketmaster",
-   "title": "Lessio & Aslar Warm Up: Astral",
+   "title": "Lessio & Aslar",
    "category": "Music",
    "start": "2027-01-09T18:30:00Z",
    "venue": "Cliff Venue",
@@ -793,6 +775,24 @@
    "currency": null
   },
   {
+   "id": "tm_Z1HyzZyMZ6GNakkt",
+   "source": "ticketmaster",
+   "title": "Teklif",
+   "category": "Arts & Theatre",
+   "start": "2027-01-26T17:30:00Z",
+   "venue": "İzmir AKM Yunus Emre Salonu",
+   "city": "İzmir",
+   "lat": 38.41541665414682,
+   "lng": 27.12614875247563,
+   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
+   "url": "https://www.biletix.com/performance/6BY25/001/TURKIYE/tr",
+   "desc": null,
+   "genre": "Theatre",
+   "price_min": null,
+   "price_max": null,
+   "currency": null
+  },
+  {
    "id": "tm_Z2HyzZyMZ6Nq9dvve",
    "source": "ticketmaster",
    "title": "Salih Bademci - Sesler",
@@ -874,10 +874,10 @@
    "city": "İzmir",
    "lat": 38.474939,
    "lng": 27.074137,
-   "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/6HYT0/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Jazz",
+   "genre": "Pop",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -1234,10 +1234,10 @@
    "city": "İzmir",
    "lat": 38.39914894462486,
    "lng": 27.068317879464047,
-   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/66505/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Comedy",
+   "genre": "Theatre",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -1364,6 +1364,24 @@
    "url": "https://www.biletix.com/performance/6RG23/001/TURKIYE/tr",
    "desc": null,
    "genre": "Rock",
+   "price_min": null,
+   "price_max": null,
+   "currency": null
+  },
+  {
+   "id": "tm_Z2HyzZyMZ6pQv7vve",
+   "source": "ticketmaster",
+   "title": "Zeynep Casalini",
+   "category": "Music",
+   "start": "2027-03-13T18:00:00Z",
+   "venue": "Hayal Kahvesi İzmir",
+   "city": "İzmir",
+   "lat": 38.447141,
+   "lng": 27.173694,
+   "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
+   "url": "https://www.biletix.com/performance/6LP03/001/TURKIYE/tr",
+   "desc": null,
+   "genre": "Pop",
    "price_min": null,
    "price_max": null,
    "currency": null
