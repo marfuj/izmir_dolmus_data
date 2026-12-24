@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:51:14.954447+00:00",
+ "updated": "2026-12-24T10:10:21.548122+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
  "count": 90,
  "events": [
@@ -199,6 +199,24 @@
    "currency": null
   },
   {
+   "id": "tm_ZaHyzZyMZ6_G7HZZv",
+   "source": "ticketmaster",
+   "title": "Lessio & Aslar",
+   "category": "Music",
+   "start": "2027-01-09T16:00:00Z",
+   "venue": "Cliff Venue",
+   "city": "İzmir",
+   "lat": 38.463610996536,
+   "lng": 27.218173814649738,
+   "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_PORTRAIT_16_9.jpg",
+   "url": "https://www.biletix.com/performance/6OF00/001/TURKIYE/tr",
+   "desc": null,
+   "genre": "Hip-Hop/Rap",
+   "price_min": null,
+   "price_max": null,
+   "currency": null
+  },
+  {
    "id": "tm_Z2HyzZyMZ6LO55vve",
    "source": "ticketmaster",
    "title": "Fazıl Say: 2027 Beethoven Yılı Konserleri",
@@ -230,24 +248,6 @@
    "url": "https://www.biletix.com/performance/6RG07/001/TURKIYE/tr",
    "desc": null,
    "genre": null,
-   "price_min": null,
-   "price_max": null,
-   "currency": null
-  },
-  {
-   "id": "tm_ZaHyzZyMZ6_G7HZZv",
-   "source": "ticketmaster",
-   "title": "Lessio & Aslar",
-   "category": "Music",
-   "start": "2027-01-09T18:30:00Z",
-   "venue": "Cliff Venue",
-   "city": "İzmir",
-   "lat": 38.463610996536,
-   "lng": 27.218173814649738,
-   "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_PORTRAIT_16_9.jpg",
-   "url": "https://www.biletix.com/performance/6OF00/001/TURKIYE/tr",
-   "desc": null,
-   "genre": "Hip-Hop/Rap",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -766,10 +766,10 @@
    "city": "İzmir",
    "lat": 38.474939,
    "lng": 27.074137,
-   "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/6HYT0/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Pop",
+   "genre": "Jazz",
    "price_min": null,
    "price_max": null,
    "currency": null
