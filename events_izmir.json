@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T10:10:21.548122+00:00",
+ "updated": "2026-12-25T10:19:33.568335+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
- "count": 90,
+ "count": 91,
  "events": [
   {
    "id": "ibb_6835",
@@ -622,10 +622,10 @@
    "city": "İzmir",
    "lat": 38.41541665414682,
    "lng": 27.12614875247563,
-   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
    "url": "https://www.biletix.com/performance/6D716/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Theatre",
+   "genre": "Comedy",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -914,6 +914,24 @@
    "url": "https://www.biletix.com/performance/6DT01/001/TURKIYE/tr",
    "desc": null,
    "genre": "Theatre",
+   "price_min": null,
+   "price_max": null,
+   "currency": null
+  },
+  {
+   "id": "tm_Z2HyzZyMZ66Ov6vve",
+   "source": "ticketmaster",
+   "title": "Sabahat Akkiraz",
+   "category": "Music",
+   "start": "2027-02-12T17:30:00Z",
+   "venue": "Bostanlı Karşıyaka Theatre",
+   "city": "İzmir",
+   "lat": 38.454575,
+   "lng": 27.099511,
+   "image": "https://s1.ticketm.net/dam/c/779/d4bc7e11-1b50-4aa4-a2be-0a21569f5779_106531_RETINA_PORTRAIT_16_9.jpg",
+   "url": "https://www.biletix.com/performance/66V06/001/TURKIYE/tr",
+   "desc": null,
+   "genre": "Folk",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -1216,10 +1234,10 @@
    "city": "İzmir",
    "lat": 38.454575,
    "lng": 27.099511,
-   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
    "url": "https://www.biletix.com/performance/66506/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Theatre",
+   "genre": "Comedy",
    "price_min": null,
    "price_max": null,
    "currency": null
