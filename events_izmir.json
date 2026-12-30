@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T10:47:44.989862+00:00",
+ "updated": "2026-12-30T10:36:30.081702+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
- "count": 86,
+ "count": 87,
  "events": [
   {
    "id": "ibb_6835",
@@ -658,10 +658,10 @@
    "city": "İzmir",
    "lat": 38.474939,
    "lng": 27.074137,
-   "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/6HYT0/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Pop",
+   "genre": "Jazz",
    "price_min": null,
    "price_max": null,
    "currency": null
@@ -680,6 +680,24 @@
    "url": "https://www.biletix.com/performance/6LP00/001/TURKIYE/tr",
    "desc": null,
    "genre": "Pop",
+   "price_min": null,
+   "price_max": null,
+   "currency": null
+  },
+  {
+   "id": "tm_Z2HyzZyMZ6f_fvvve",
+   "source": "ticketmaster",
+   "title": "Zafer Algöz - Loading",
+   "category": "Arts & Theatre",
+   "start": "2027-02-03T17:30:00Z",
+   "venue": "Bostanlı Karşıyaka Theatre",
+   "city": "İzmir",
+   "lat": 38.454575,
+   "lng": 27.099511,
+   "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_16_9.jpg",
+   "url": "https://www.biletix.com/performance/6JOJ0/001/TURKIYE/tr",
+   "desc": null,
+   "genre": "Comedy",
    "price_min": null,
    "price_max": null,
    "currency": null
