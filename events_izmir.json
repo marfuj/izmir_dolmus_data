@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:36:30.081702+00:00",
+ "updated": "2026-12-31T10:40:21.485245+00:00",
  "source": "Ticketmaster (Biletix) + İBB",
  "count": 87,
  "events": [
@@ -658,10 +658,10 @@
    "city": "İzmir",
    "lat": 38.474939,
    "lng": 27.074137,
-   "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg",
+   "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
    "url": "https://www.biletix.com/performance/6HYT0/001/TURKIYE/tr",
    "desc": null,
-   "genre": "Jazz",
+   "genre": "Pop",
    "price_min": null,
    "price_max": null,
    "currency": null
